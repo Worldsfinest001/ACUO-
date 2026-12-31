@@ -1,0 +1,2 @@
+const btn=document.querySelector('.menu-btn');const nav=document.querySelector('.nav');if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});}
+document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const msg=form.querySelector('.form-note');if(msg)msg.textContent='Thank you. Your inquiry has been prepared. Connect this form to ACUO email or CRM to receive submissions.';}));
